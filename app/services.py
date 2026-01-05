@@ -6,6 +6,7 @@ class ClienteService:
         self.repo = ClienteRepository()
 
     def obtener_clientes(self, db: Session):
+        # Nuevo comentario
         return self.repo.get_all(db)
 
     def registrar_cliente(self, db: Session, datos):
