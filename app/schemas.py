@@ -10,7 +10,7 @@ class ClienteResponse(ClienteCreate):
     id_cliente: int
     class Config:
         orm_mode = True
-
+# ReservaCreate
 class ReservaCreate(BaseModel):
     fecha_inicio: date
     fecha_fin: date
