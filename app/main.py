@@ -6,7 +6,7 @@ from .controllers import router
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="Sistema de Reservas Hotel Grupo B",
+    title="Sistema de Reservas Hotel Grupo B V1",
     description="Backend implementado con Arquitectura por Capas",
     version="1.0.0"
 )
